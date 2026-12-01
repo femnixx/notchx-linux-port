@@ -5,12 +5,12 @@
 <h1 align="center">NotchX</h1>
 
 <p align="center">
-  A modern notch-style utility for Windows, inspired by the experience of using a similar app on macOS and extended with features built specifically for Windows.
+  A direct Linux port of NotchX — a notch-style utility for Arch Linux running the niri Wayland compositor, written in C, targeting a 40–80 MB memory footprint.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Navneet035/NotchX/actions"><img src="https://github.com/Navneet035/NotchX/actions/workflows/build.yml/badge.svg" alt="Build" /></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 | 11" />
+  <a href="https://github.com/femnixx/notchx-linux-port/actions"><img src="https://github.com/femnixx/notchx-linux-port/actions/workflows/build.yml/badge.svg" alt="Build" /></a>
+  <img src="https://img.shields.io/badge/Arch%20Linux-niri-0078D4" alt="Arch Linux | niri" />
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT licence" />
 </p>
 
